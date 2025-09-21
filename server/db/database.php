@@ -141,6 +141,41 @@ class TestSt
     }
 }
 
+
+class Old_plan_stations{
+    public int $id;
+    public string $code;
+    public string $name;
+    public string $hours;
+    public string $noVisualHours;
+    public string $loc;
+    public string $header;
+
+    public function __construct(array $data){
+        $this->id = $data['id'];
+        $this->code = $data['code'];
+        $this->name = $data['name'];
+        $this->hours = $data['hours'];
+        $this->noVisualHours = $data['noVisualHours'];
+        $this->loc = $data['loc'];
+        $this->header = $data['header'];
+    }
+
+    public function toArray(): array
+    {
+        return [
+            'id' => $this->id,
+            'code' => $this->code,
+            'name' => $this->name,
+            'hours' => $this->hours,
+            'noVisualHours' => $this->noVisualHours,
+            'loc' => $this->loc,
+            'header' => $this->header,
+        ];
+    }
+
+}
+
 class Database
 {
     private static $client;
@@ -225,7 +260,8 @@ $collectionsMap = [
     __DIR__.'/messages.json' => 'messages',
     __DIR__.'/settings.json' => 'settings',
     __DIR__.'/sites.json' => 'sites',
-    __DIR__.'/testSt.json' => 'testSt'
+    __DIR__.'/testSt.json' => 'testSt',
+
 ];
 
 if (!Database::databaseExists($dbName)) {

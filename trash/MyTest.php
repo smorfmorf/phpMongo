@@ -48,17 +48,4 @@ require 'vendor/autoload.php';
 // echo json_encode($res);
 
 
-$message = 'Hack';
-$to = "mmaxim0@mail.ru";
-$from = "mega///.com";
-
-$subject = "=?utf-8?b?".base64_encode($message)."?=";
-$headers = "From: $from\r\nReply-To: $from\r\nContent-type: text/html; charset=utf-8\r\n";
-mail($to, $subject, $message, $headers);
-
-// кодировка темы сообщения
-
-
-$char = md5('test');
-print_r($char);
 ?>

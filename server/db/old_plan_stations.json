@@ -1,0 +1,1568 @@
+[
+  {
+    "_id": 1,
+    "code": "30499",
+    "name": "Тында",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 2,
+    "code": "30683",
+    "name": "Ерофей Павлович",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 3,
+    "code": "30692",
+    "name": "Сковородино",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 4,
+    "code": "31168",
+    "name": "Аян",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 5,
+    "code": "31253",
+    "name": "Бомнак",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 6,
+    "code": "31295",
+    "name": "Магдагачи",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 7,
+    "code": "31300",
+    "name": "Зея",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 8,
+    "code": "31329",
+    "name": "Экимчан",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 9,
+    "code": "31348",
+    "name": "Бурукан",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 10,
+    "code": "31369",
+    "name": "Николаевск-на-Амуре",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 11,
+    "code": "31371",
+    "name": "Черняево",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 12,
+    "code": "31416",
+    "name": "Им.Полины Осипенко",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 13,
+    "code": "31418",
+    "name": "Веселая Горка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 14,
+    "code": "31439",
+    "name": "Богородское",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 15,
+    "code": "31445",
+    "name": "Свободный",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 16,
+    "code": "31474",
+    "name": "Усть-Умальта",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 17,
+    "code": "31484",
+    "name": "Хуларин",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 18,
+    "code": "31512",
+    "name": "Благовещенск ОГМС",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 19,
+    "code": "31538",
+    "name": "Сутур",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 20,
+    "code": "31707",
+    "name": "Екатерино-Никольское",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 21,
+    "code": "31735",
+    "name": "Хабаровск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 22,
+    "code": "31770",
+    "name": "Советская Гавань",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 23,
+    "code": "30385",
+    "name": "Усть-Нюкжа",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 24,
+    "code": "30686",
+    "name": "Игнашино",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 25,
+    "code": "31152",
+    "name": "Нелькан",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 26,
+    "code": "31174",
+    "name": "Большой Шантар",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 27,
+    "code": "31388",
+    "name": "Норск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 28,
+    "code": "31478",
+    "name": "Софийский Прииск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 29,
+    "code": "31442",
+    "name": "Шимановск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 30,
+    "code": "31489",
+    "name": "Горин",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 31,
+    "code": "31521",
+    "name": "Братолюбовка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 32,
+    "code": "31527",
+    "name": "Завитая",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 33,
+    "code": "31532",
+    "name": "Чекунда",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 34,
+    "code": "31534",
+    "name": "Сектагли",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 35,
+    "code": "31587",
+    "name": "Поярково",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 36,
+    "code": "31594",
+    "name": "Архара",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 37,
+    "code": "31624",
+    "name": "Урми",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 38,
+    "code": "31632",
+    "name": "Кур",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 39,
+    "code": "31655",
+    "name": "Троицкое",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 40,
+    "code": "31702",
+    "name": "Облучье",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 41,
+    "code": "31713",
+    "name": "Биробиджан",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 42,
+    "code": "31725",
+    "name": "Смидович",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 43,
+    "code": "31754",
+    "name": "Тивяку",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 44,
+    "code": "31801",
+    "name": "Гвасюги",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 45,
+    "code": "30695",
+    "name": "Джалинда",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 46,
+    "code": "31263",
+    "name": "Локшак",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 47,
+    "code": "31299",
+    "name": "Тыгда",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 48,
+    "code": "31373",
+    "name": "Октябрьский Прииск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 49,
+    "code": "31392",
+    "name": "Стойба",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 50,
+    "code": "31443",
+    "name": "Мазаново",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 51,
+    "code": "31469",
+    "name": "Чегдомын",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 52,
+    "code": "31513",
+    "name": "Белогорск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 53,
+    "code": "31583",
+    "name": "Малиновка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 54,
+    "code": "31710",
+    "name": "Ленинское",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 55,
+    "code": "31733",
+    "name": "Елабуга",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 56,
+    "code": "31786",
+    "name": "Вяземская",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 57,
+    "code": "31788",
+    "name": "Лермонтовка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 58,
+    "code": "31792",
+    "name": "Бичевая",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 59,
+    "code": "31832",
+    "name": "Бикин",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 60,
+    "code": "31158",
+    "name": "Батомга",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 61,
+    "code": "31285",
+    "name": "Удское",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 62,
+    "code": "31504",
+    "name": "Циммермановка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 63,
+    "code": "31561",
+    "name": "Комсомольск-на-Амуре",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 64,
+    "code": "31677",
+    "name": "Солекуль",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 65,
+    "code": "31683",
+    "name": "Тумнин",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 66,
+    "code": "31318",
+    "name": "Дугда",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 67,
+    "code": "31397",
+    "name": "Бысса",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 68,
+    "code": "31679",
+    "name": "Мопау",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 69,
+    "code": "31087",
+    "name": "Улья",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 70,
+    "code": "31257",
+    "name": "Береговой",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 71,
+    "code": "31286",
+    "name": "Чумикан",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 72,
+    "code": "31362",
+    "name": "Литке",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 73,
+    "code": "31366",
+    "name": "О.Байдуков",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 74,
+    "code": "31423",
+    "name": "Удинское",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 75,
+    "code": "31436",
+    "name": "Джаоре",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 76,
+    "code": "31441",
+    "name": "Саскаль",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 77,
+    "code": "31502",
+    "name": "Мариинск",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 78,
+    "code": "31566",
+    "name": "Сегжема",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 79,
+    "code": "31548",
+    "name": "Верховье Урми",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 80,
+    "code": "31647",
+    "name": "Литовко",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 81,
+    "code": "31766",
+    "name": "Иоли",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 82,
+    "code": "31790",
+    "name": "Георгиевка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 83,
+    "code": "31815",
+    "name": "Сукпай",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 84,
+    "code": "31511",
+    "name": "Сергеевка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 85,
+    "code": "31562",
+    "name": "Нижнетамбовское",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 86,
+    "code": "30497",
+    "name": "Лопча",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 87,
+    "code": "31524",
+    "name": "Екатеринославка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 88,
+    "code": "31586",
+    "name": "Константиновка",
+    "hours": [0, 6, 12, 18],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СМ"
+  },
+  {
+    "_id": 89,
+    "code": "30499",
+    "name": "Тында",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 90,
+    "code": "30683",
+    "name": "Ерофей Павлович",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 91,
+    "code": "30692",
+    "name": "Сковородино",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 92,
+    "code": "31168",
+    "name": "Аян",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 93,
+    "code": "31253",
+    "name": "Бомнак",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 94,
+    "code": "31295",
+    "name": "Магдагачи",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 95,
+    "code": "31300",
+    "name": "Зея",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 96,
+    "code": "31329",
+    "name": "Экимчан",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 97,
+    "code": "31348",
+    "name": "Бурукан",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 98,
+    "code": "31369",
+    "name": "Николаевск-на-Амуре",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 99,
+    "code": "31371",
+    "name": "Черняево",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 100,
+    "code": "31416",
+    "name": "Им.Полины Осипенко",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 101,
+    "code": "31418",
+    "name": "Веселая Горка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 102,
+    "code": "31439",
+    "name": "Богородское",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 103,
+    "code": "31445",
+    "name": "Свободный",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 104,
+    "code": "31474",
+    "name": "Усть-Умальта",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 105,
+    "code": "31484",
+    "name": "Хуларин",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 106,
+    "code": "31510",
+    "name": "Благовещенск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 107,
+    "code": "31538",
+    "name": "Сутур",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 108,
+    "code": "31707",
+    "name": "Екатерино-Никольское",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 109,
+    "code": "31735",
+    "name": "Хабаровск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 110,
+    "code": "31770",
+    "name": "Советская Гавань",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 111,
+    "code": "30385",
+    "name": "Усть-Нюкжа",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 112,
+    "code": "30686",
+    "name": "Игнашино",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 113,
+    "code": "31152",
+    "name": "Нелькан",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 114,
+    "code": "31174",
+    "name": "Большой Шантар",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 115,
+    "code": "31388",
+    "name": "Норск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 116,
+    "code": "31442",
+    "name": "Шимановск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 117,
+    "code": "31478",
+    "name": "Софийский Прииск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 118,
+    "code": "31489",
+    "name": "Горин",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 119,
+    "code": "31521",
+    "name": "Братолюбовка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 120,
+    "code": "31527",
+    "name": "Завитая",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 121,
+    "code": "31532",
+    "name": "Чекунда",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 122,
+    "code": "31534",
+    "name": "Сектагли",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 123,
+    "code": "31587",
+    "name": "Поярково",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 124,
+    "code": "31594",
+    "name": "Архара",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 125,
+    "code": "31624",
+    "name": "Урми",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 126,
+    "code": "31632",
+    "name": "Кур",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 127,
+    "code": "31655",
+    "name": "Троицкое",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 128,
+    "code": "31702",
+    "name": "Облучье",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 129,
+    "code": "31713",
+    "name": "Биробиджан",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 130,
+    "code": "31725",
+    "name": "Смидович",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 131,
+    "code": "31754",
+    "name": "Тивяку",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 132,
+    "code": "31801",
+    "name": "Гвасюги",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 133,
+    "code": "30695",
+    "name": "Джалинда",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 134,
+    "code": "31299",
+    "name": "Тыгда",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 135,
+    "code": "31373",
+    "name": "Октябрьский Прииск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 136,
+    "code": "31443",
+    "name": "Мазаново",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 137,
+    "code": "31469",
+    "name": "Чегдомын",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 138,
+    "code": "31513",
+    "name": "Белогорск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 139,
+    "code": "31583",
+    "name": "Малиновка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 140,
+    "code": "31710",
+    "name": "Ленинское",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 141,
+    "code": "31733",
+    "name": "Елабуга",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 142,
+    "code": "31786",
+    "name": "Вяземская",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 143,
+    "code": "31788",
+    "name": "Лермонтовка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 144,
+    "code": "31792",
+    "name": "Бичевая",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 145,
+    "code": "31832",
+    "name": "Бикин",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 146,
+    "code": "31285",
+    "name": "Удское",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 147,
+    "code": "31504",
+    "name": "Циммермановка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 148,
+    "code": "31561",
+    "name": "Комсомольск-на-Амуре",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 149,
+    "code": "31677",
+    "name": "Солекуль",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 150,
+    "code": "31683",
+    "name": "Тумнин",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 151,
+    "code": "31318",
+    "name": "Дугда",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 152,
+    "code": "31397",
+    "name": "Бысса",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 153,
+    "code": "31679",
+    "name": "Мопау",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 154,
+    "code": "30497",
+    "name": "Лопча",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 155,
+    "code": "31087",
+    "name": "Улья",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 156,
+    "code": "31257",
+    "name": "Береговой",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 157,
+    "code": "31286",
+    "name": "Чумикан",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 158,
+    "code": "31362",
+    "name": "Литке",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 159,
+    "code": "31366",
+    "name": "О.Байдуков",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 160,
+    "code": "31423",
+    "name": "Удинское",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 161,
+    "code": "31436",
+    "name": "Джаоре",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 162,
+    "code": "31502",
+    "name": "Мариинск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 163,
+    "code": "31566",
+    "name": "Сегжема",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 164,
+    "code": "31548",
+    "name": "Верховье Урми",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 165,
+    "code": "31647",
+    "name": "Литовко",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 166,
+    "code": "31790",
+    "name": "Георгиевка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 167,
+    "code": "31815",
+    "name": "Сукпай",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 168,
+    "code": "31511",
+    "name": "Сергеевка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 169,
+    "code": "31441",
+    "name": "Саскаль",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 170,
+    "code": "31392",
+    "name": "Стойба",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 171,
+    "code": "31524",
+    "name": "Екатеринославка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 172,
+    "code": "31586",
+    "name": "Константиновка",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 173,
+    "code": "31734",
+    "name": "Хабаровск",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  },
+  {
+    "_id": 174,
+    "code": "31562",
+    "name": "Нижнетамбовское",
+    "hours": [3, 9, 15, 21],
+    "noVisualHours": [],
+    "loc": "hbrw",
+    "header": "СИ"
+  }
+]

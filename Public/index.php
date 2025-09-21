@@ -116,6 +116,8 @@ require __DIR__ . '/../server/db/database.php';
     <script type="module">
     import OtherComponent from './OtherComponent.js';
     import StationPage from './pages/StationPage.js';
+    import PlanContent from './pages/PlanContent.js';
+    import SmenaHour from './pages/SmenaHour.js';
 
     const {
         createApp
@@ -148,7 +150,8 @@ require __DIR__ . '/../server/db/database.php';
     };
 
 
-
+    // Глобальная регистрация (если нужно)
+    // app.component("other-component", OtherComponent);
     const app = createApp({
         //* Локальная регистрация Компонента
         components: {
@@ -158,12 +161,17 @@ require __DIR__ . '/../server/db/database.php';
     });
 
     const routes = [{
-        path: '/',
-        component: StationPage
-    }, {
-        path: '/plan',
-        component: SettingsComponent
-    }];
+            path: '/',
+            component: StationPage
+        }, {
+            path: '/plan',
+            component: PlanContent
+        },
+        {
+            path: '/smenaHour',
+            component: SmenaHour
+        }
+    ];
 
     // Создание роутера
     const router = createRouter({
@@ -171,8 +179,7 @@ require __DIR__ . '/../server/db/database.php';
         routes
     });
 
-    // Глобальная регистрация
-    // app.component("other-component", OtherComponent);
+
     app.use(router);
     app.mount('#app');
     </script>

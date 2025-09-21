@@ -216,6 +216,12 @@ body {
   animation-delay: -1.1s;
 }
 
+@media print {
+  header {
+    display: none !important;
+  }
+}
+
 /* Анимация прозрачности */
 @keyframes lds-default {
   0%,
@@ -226,4 +232,692 @@ body {
   80% {
     opacity: 0;
   }
+}
+.plan {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: 30px 10% 100px 10%;
+  background: white;
+  border-radius: 5px;
+  padding: 40px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 1px -1px,
+    rgba(0, 0, 0, 0.14) 0px 1px 1px 0px, rgba(0, 0, 0, 0.12) 0px 1px 3px 0px;
+}
+
+.plan h5 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.plan .plan-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 60px;
+}
+
+.plan .plan-header h6 {
+  max-width: 200px;
+}
+
+.plan .plan-header h6:last-child {
+  text-align: right;
+}
+
+.plan .plan-content .posts,
+.plan .plan-content .acti {
+  display: flex;
+  align-items: baseline;
+}
+
+.plan .plan-content .posts input,
+.plan .plan-content .acti input {
+  width: 100px;
+  margin-left: 10px;
+}
+
+.plan .plan-content .plan-info {
+  margin-bottom: 20px;
+}
+
+.plan .plan-content .plan-item {
+  padding: 30px 20px;
+}
+
+.plan .plan-content .plan-item:nth-child(even) {
+  background: #e7ebf0;
+}
+
+.plan .plan-content .plan-item .acti {
+  margin-top: 20px;
+}
+
+.plan .plan-content .plan-item .p-normal {
+  font-weight: normal;
+  display: flex;
+  width: 50%;
+  align-items: baseline;
+  margin: 10px 0 0 0;
+}
+
+.plan .plan-content .plan-item .p-normal .st-post {
+  width: 100px;
+}
+
+.plan .plan-content .plan-item button.form-control.meteo-add {
+  margin-left: auto;
+}
+
+.plan .plan-content .plan-item .station-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.plan .plan-content .plan-item select {
+  display: block !important;
+}
+
+.plan .plan-content .plan-item .select-separate__stations {
+  width: 100%;
+}
+
+.plan .plan-content .plan-item .separate-form__field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline !important;
+  justify-content: space-between;
+  background: aliceblue;
+  margin: 20px 0;
+  padding: 30px 20px;
+  box-shadow: #665f5f33 0px 2px 3px 1px, #665f5f33 2px 1px 3px 0px,
+    #665f5f33 1px 2px 3px 0px;
+}
+
+.plan .plan-content .plan-item .separate-form__field textarea.form-control {
+  height: 30px;
+  margin: 0 20px !important;
+}
+
+.plan .plan-content .plan-item .separate-form__field .full-add {
+  border-radius: 15px !important;
+  padding: 2.5px 10px;
+  height: auto !important;
+  width: auto !important;
+  font-size: 12px !important;
+  margin-left: auto;
+}
+
+.plan .plan-content .plan-item .separate-form__field .full-add:hover {
+  background: #ad8200;
+}
+
+.plan .plan-content .plan-item .separate-form__field .full-delete {
+  border-radius: 15px !important;
+  padding: 5px 20px;
+  height: auto;
+}
+
+.plan .plan-content .plan-item .separate-form__field .separate__stations-item {
+  flex-direction: column;
+}
+
+.plan .plan-content .plan-item .separate-form__field .separate__item {
+  display: flex;
+  align-items: baseline !important;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.plan
+  .plan-content
+  .plan-item
+  .separate-form__field
+  .select-separate__stations {
+  width: 100% !important;
+  left: 0;
+}
+
+.plan .plan-content .plan-item .separate-form__field button.add-separate__item {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background: #ffc107;
+  border: transparent;
+  font-size: 22px;
+  box-shadow: 0 1px 4px #9b7504;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.plan .plan-content .plan-item .separate-form__field .separate__stations-item {
+  display: flex;
+  align-items: start;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.plan
+  .plan-content
+  .plan-item
+  .separate-form__field
+  .separate__stations-item
+  .delete-separate {
+  min-width: 30px !important;
+  height: 30px;
+  font-size: 12px;
+}
+
+.plan .plan-content .plan-item .select-registr,
+.plan .plan-content .plan-item .select-meteo {
+  width: 300px;
+}
+
+.plan .plan-content .plan-item p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.plan .plan-content .plan-item textarea.form-control {
+  border: none !important;
+  border-radius: 0;
+  border-bottom: 2px solid #bdd0e1 !important;
+  outline: none;
+  height: 30px;
+  margin: 0 20px;
+}
+
+.plan .plan-content .plan-item .select-st {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.plan
+  .plan-content
+  .plan-item
+  .select-st
+  .dropdown.bootstrap-select.show-tick.select-stations {
+  width: 100%;
+}
+
+.plan
+  .plan-content
+  .plan-item
+  .select-st
+  .dropdown.bootstrap-select.show-tick.select-stations
+  .filter-option-inner-inner {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.plan
+  .plan-content
+  .plan-item
+  button.btn.dropdown-toggle.bs-placeholder.btn-light,
+.plan
+  .plan-content
+  .plan-item
+  button.btn.dropdown-toggle.bs-placeholder.btn-light.show {
+  background: white !important;
+  width: 100%;
+  border: 2px solid #bdd0e1;
+}
+
+.plan .plan-content .plan-item button.btn.dropdown-toggle.btn-light,
+.plan .plan-content .plan-item button.btn.dropdown-toggle.btn-light.show {
+  background: aliceblue;
+  width: 100%;
+  border: 2px solid #bdd0e1;
+}
+
+.plan .plan-content .plan-item .snow-date,
+.plan .plan-content .plan-item .integration {
+  margin-left: 0 !important;
+  margin-top: 20px !important;
+}
+
+.plan .plan-content .plan-item .hot-add,
+.plan .plan-content .plan-item .view-add,
+.plan .plan-content .plan-item .registr-add,
+.plan .plan-content .plan-item .separate-add,
+.plan .plan-content .plan-item .vane-add,
+.plan .plan-content .plan-item .reserve-add,
+.plan .plan-content .plan-item .wind-add,
+.plan .plan-content .plan-item .meteo-add {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background: #42ad40;
+  border: transparent;
+  font-size: 22px;
+  box-shadow: 0 1px 4px #2e2828;
+  justify-content: center;
+  margin: 0;
+}
+
+.plan .plan-content .plan-item .hot-add:hover,
+.plan .plan-content .plan-item .view-add:hover,
+.plan .plan-content .plan-item .registr-add:hover,
+.plan .plan-content .plan-item .separate-add:hover,
+.plan .plan-content .plan-item .vane-add:hover,
+.plan .plan-content .plan-item .reserve-add:hover,
+.plan .plan-content .plan-item .wind-add:hover,
+.plan .plan-content .plan-item .meteo-add:hover {
+  background: #921622;
+}
+
+.plan .plan-content .plan-item form {
+  margin: 20px 0;
+}
+
+.plan .plan-content .plan-item form .delete-hot,
+.plan .plan-content .plan-item form .delete-view,
+.plan .plan-content .plan-item form .delete-registr,
+.plan .plan-content .plan-item form .delete-separate,
+.plan .plan-content .plan-item form .delete-vane,
+.plan .plan-content .plan-item form .delete-reserve,
+.plan .plan-content .plan-item form .delete-meteo,
+.plan .plan-content .plan-item form .delete-wind {
+  min-width: 30px !important;
+  background: #dc3545;
+  color: white;
+  border-radius: 50%;
+  height: 30px;
+  border: transparent;
+  padding: 0;
+  font-size: 12px;
+  box-shadow: 0 1px 4px #2e2828;
+}
+
+.plan .plan-content .plan-item form .delete-hot:hover,
+.plan .plan-content .plan-item form .delete-view:hover,
+.plan .plan-content .plan-item form .delete-registr:hover,
+.plan .plan-content .plan-item form .delete-separate:hover,
+.plan .plan-content .plan-item form .delete-vane:hover,
+.plan .plan-content .plan-item form .delete-reserve:hover,
+.plan .plan-content .plan-item form .delete-meteo:hover,
+.plan .plan-content .plan-item form .delete-wind:hover {
+  background: #921622;
+}
+
+.plan .plan-content .plan-item form .hot-form__field textarea.form-control,
+.plan .plan-content .plan-item form .view-form__field textarea.form-control,
+.plan .plan-content .plan-item form .registr-form__field textarea.form-control,
+.plan .plan-content .plan-item form .separate-form__field textarea.form-control,
+.plan .plan-content .plan-item form .vane-form__field textarea.form-control,
+.plan .plan-content .plan-item form .reserve-form__field textarea.form-control,
+.plan .plan-content .plan-item form .wind-form__field textarea.form-control {
+  height: 30px;
+  margin: 0 20px;
+}
+
+.plan .plan-content .plan-item form .hot-form__field,
+.plan .plan-content .plan-item form .view-form__field,
+.plan .plan-content .plan-item form .registr-form__field,
+.plan .plan-content .plan-item form .separate-form__field,
+.plan .plan-content .plan-item form .vane-form__field,
+.plan .plan-content .plan-item form .reserve-form__field,
+.plan .plan-content .plan-item form .meteo-form__field,
+.plan .plan-content .plan-item form .wind-form__field {
+  display: flex;
+  font-size: 14px;
+  margin-bottom: 10px;
+  align-items: end;
+}
+
+.plan .plan-content .plan-item form .hot-form__field input,
+.plan .plan-content .plan-item form .hot-form__field select,
+.plan .plan-content .plan-item form .hot-form__field textarea,
+.plan .plan-content .plan-item form .view-form__field input,
+.plan .plan-content .plan-item form .view-form__field select,
+.plan .plan-content .plan-item form .view-form__field textarea,
+.plan .plan-content .plan-item form .registr-form__field input,
+.plan .plan-content .plan-item form .registr-form__field select,
+.plan .plan-content .plan-item form .registr-form__field textarea,
+.plan .plan-content .plan-item form .separate-form__field input,
+.plan .plan-content .plan-item form .separate-form__field select,
+.plan .plan-content .plan-item form .separate-form__field textarea,
+.plan .plan-content .plan-item form .vane-form__field input,
+.plan .plan-content .plan-item form .vane-form__field select,
+.plan .plan-content .plan-item form .vane-form__field textarea,
+.plan .plan-content .plan-item form .reserve-form__field input,
+.plan .plan-content .plan-item form .reserve-form__field select,
+.plan .plan-content .plan-item form .reserve-form__field textarea,
+.plan .plan-content .plan-item form .meteo-form__field input,
+.plan .plan-content .plan-item form .meteo-form__field select,
+.plan .plan-content .plan-item form .meteo-form__field textarea,
+.plan .plan-content .plan-item form .wind-form__field input,
+.plan .plan-content .plan-item form .wind-form__field select,
+.plan .plan-content .plan-item form .wind-form__field textarea {
+  min-height: 40px;
+  padding: 5px 10px;
+  border: 2px solid #bdd0e1;
+}
+
+.plan .plan-content .plan-item form .meteo-form__field .select-meteo {
+  width: 300px;
+}
+
+.plan .plan-content .plan-item form .meteo-form__field .meteo-date {
+  width: 250px;
+}
+
+/* SmenaHour */
+.table-data {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 30px 5%;
+  background: white;
+  border-radius: 5px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 1px -1px,
+    rgba(0, 0, 0, 0.14) 0px 1px 1px 0px, rgba(0, 0, 0, 0.12) 0px 1px 3px 0px;
+}
+
+.table-data__header {
+  display: flex;
+  width: 100%;
+  font-size: 24px;
+  background: #699ad5;
+  color: white;
+  border-bottom: 1px solid black;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.table-data__header-item {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.table-data__header-item:first-child {
+  width: 30%;
+  border-right: 1px solid black;
+}
+.table-data__header-item:last-child {
+  width: 70%;
+}
+
+.table-data__body-item {
+  display: flex;
+  width: 100%;
+  border-bottom: 1px solid black;
+}
+.table-data__body-item .content-popover {
+  top: -50px;
+  position: absolute;
+  left: 90px;
+  z-index: 1;
+  background: white;
+  min-width: 350px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  width: -moz-max-content;
+  width: max-content;
+  box-shadow: 0 5px 10px rgb(131, 149, 165);
+}
+.table-data__body-item .content-popover .popover-arrow {
+  position: absolute;
+  top: 0px;
+  left: -9px;
+}
+.table-data__body-item .content-popover .popover-arrow::before {
+  position: absolute;
+  display: block;
+  content: "";
+  border-color: transparent;
+  border-style: solid;
+  left: 0;
+  border-width: 0.5rem 0.5rem 0.5rem 0;
+  border-right-color: rgb(0, 0, 0);
+}
+.table-data__body-item .content-popover .popover-arrow::after {
+  position: absolute;
+  display: block;
+  content: "";
+  border-color: transparent;
+  border-style: solid;
+  left: 1px;
+  border-width: 0.5rem 0.5rem 0.5rem 0;
+  border-right-color: #fff;
+}
+.table-data__body-item .content-popover-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: aliceblue;
+  padding: 10px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+.table-data__body-item .content-popover-header span {
+  color: red;
+  cursor: pointer;
+}
+.table-data__body-item .content-popover .popover-body {
+  padding: 10px;
+}
+.table-data__body-item .content-popover .popover-body textarea {
+  border: 2px solid #bdd0e1;
+  outline: none;
+}
+.table-data__body-item .content-popover .popover-footer {
+  display: flex;
+  padding: 10px;
+  flex-direction: column;
+}
+.table-data__body-item .content-popover .popover-footer button {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.table-data__body-item .content-popover .popover-footer .btn-success {
+  padding: 5px;
+}
+.table-data__body-item .content-popover .popover-footer .btn-danger {
+  padding: 5px;
+}
+.table-data__body-item .content-popover .popover-remove-station {
+  width: 100%;
+}
+.table-data__body-item__stations {
+  display: flex;
+  flex-direction: column;
+}
+.table-data__body-item__stations .mandatory-header {
+  display: flex;
+  width: 100%;
+  border-bottom: 1px solid black;
+  height: 25px;
+  /* min-height: 50px; */
+  background: #001e3c;
+  color: white;
+}
+.table-data__body-item__stations .mandatory-header .mandatory-header__late {
+  width: 33.3333333333%;
+  border-right: 1px solid black;
+  font-weight: bold;
+}
+.table-data__body-item__stations .mandatory-header .mandatory-header__hidden {
+  width: 33.3333333333%;
+  border-right: 1px solid black;
+  font-weight: bold;
+}
+.table-data__body-item__stations .mandatory-header .mandatory-header__update {
+  width: 33.3333333333%;
+  font-weight: bold;
+}
+.table-data__body-item__stations .mandatory-body {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.table-data__body-item__stations .mandatory-body .mandatory-body__late {
+  width: 33.3333333333%;
+  padding: 10px 0;
+  border-right: 1px solid black;
+}
+.table-data__body-item__stations .mandatory-body .mandatory-body__hidden {
+  width: 33.3333333333%;
+  padding: 10px 0;
+  border-right: 1px solid black;
+}
+.table-data__body-item__stations .mandatory-body .mandatory-body__update {
+  width: 33.3333333333%;
+  padding: 10px 0;
+}
+.table-data__body-item .mandatory {
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+}
+.table-data__body-item .mandatory-station {
+  height: 100%;
+  border-right: 1px solid black;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  background: #699ad5;
+  color: white;
+  width: 80px;
+}
+.table-data__body-item .mandatory-station p {
+  margin: 0;
+}
+.table-data__body-item .mandatory-all {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.table-data__body-item .mandatory-all .all-header {
+  border-bottom: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  height: 50px;
+  min-height: 50px;
+}
+.table-data__body-item .mandatory-all .all-header__title {
+  display: flex;
+  border-bottom: 1px solid black;
+  background: #001e3c;
+  color: white;
+}
+.table-data__body-item .mandatory-all .all-header__title div {
+  width: 16.6666666667%;
+  border-right: 1px solid black;
+}
+.table-data__body-item .mandatory-all .all-header__title div:last-child {
+  border-right: none;
+}
+.table-data__body-item .mandatory-all .all-header__body {
+  display: flex;
+}
+.table-data__body-item .mandatory-all .all-header__body div {
+  width: 16.6666666667%;
+  border-right: 1px solid;
+}
+.table-data__body-item .mandatory-all .all-header__body div:last-child {
+  border-right: none;
+}
+.table-data__body-item .mandatory-all .all-body {
+  display: flex;
+  padding: 10px 0;
+  flex-wrap: wrap;
+  position: relative;
+  padding-right: 50px;
+}
+.table-data__body-item .mandatory-all .all-body .mandatory-item {
+  display: flex;
+  margin: 7px;
+  position: relative;
+}
+.table-data__body-item .mandatory-all .all-body .mandatory-item__stations-name {
+  padding: 2px 5px;
+  border-radius: 20px;
+  background: #dcefff;
+  border: 1px solid #b8d1e7;
+  box-shadow: 0 1px 5px #84a9cb;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+.table-data__body-item
+  .mandatory-all
+  .all-body
+  .mandatory-item__stations-name:hover {
+  background: #79ace9;
+  color: white;
+}
+.table-data__body-item .mandatory .stations {
+  display: flex;
+  flex-wrap: wrap;
+}
+.table-data__body-item .mandatory .stations-item {
+  display: flex;
+  margin: 7px;
+}
+.table-data__body-item .mandatory .stations-item__stations-name {
+  padding: 2px 5px;
+  border-radius: 20px;
+  background: #dcefff;
+  border: 1px solid #b8d1e7;
+  box-shadow: 0 1px 5px #84a9cb;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+.table-data__body-item .mandatory .stations-item__stations-name:hover {
+  background: #79ace9;
+  color: white;
+}
+.table-data__body-item .mandatory .stations-item__stations-name img {
+  width: 15px;
+  margin-left: 5px;
+}
+.table-data__body-item .mandatory .mandatory-add {
+  height: 30px;
+  width: 30px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  min-height: 30px;
+  font-weight: bold;
+  padding-bottom: 8px;
+  color: white;
+  background: #79ace9;
+  border: none;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+.table-data__body-item .mandatory:first-child {
+  width: 30%;
+  border-right: 1px solid;
+}
+.table-data__body-item .mandatory:last-child {
+  width: 70%;
+}
+.table-data__body-item:last-child {
+  border-bottom: none;
+}
+.table-data__body-item:nth-child(odd) {
+  background: #667991;
+}
+
+.table-data__body-item:nth-child(odd) .all-header__body {
+  color: white;
+}
+
+.table-data__body-item:nth-child(odd) .mandatory-station {
+  background: #4872a5;
 }

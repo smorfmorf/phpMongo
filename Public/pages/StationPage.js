@@ -232,6 +232,7 @@ export default {
                             </button>
                         </div>
                     </div>
+                    
                 </div>
 
     <transition name="fade">
@@ -321,7 +322,7 @@ export default {
                   <!-- Атрибуты -->
                   <div v-show="activeTab === 'attributes'" class="space-y-4">
                     <div class="flex items-center gap-3">
-                      <select id="attrId" class="rounded border-gray-300 shadow-lg focus:ring-blue-500 p-3" v-model="selectedAttribute">
+                      <select v-model="selectedAttribute" id="attrId" class="rounded border-gray-300 shadow-lg focus:ring-blue-500 p-3" >
                         <option disabled value="">Выбрать атрибут</option>
                         <option v-for="attr in filteredAttributesForSelector"
                           :key="attr.attrTypeId"
@@ -421,6 +422,7 @@ export default {
       },
     };
   },
+
   //! Методы жизненого цикла:
   async mounted() {
     await this.loadStations();
@@ -447,6 +449,7 @@ export default {
     }
   },
   //! ....................................
+
   computed: {
     totalPages() {
       // Когда меняем лимит или длина сообщений пересчитываем кол-во страниц
@@ -537,11 +540,13 @@ export default {
       return grouped;
     },
   },
+
   watch: {
     limit(newVal, oldVal) {
       this.currentPage = 1; // 👈 сбрасываем при смене лимита
     },
   },
+
   methods: {
     async updateStationAttribute(attr) {
       console.log("✌️attr --->", attr);
@@ -775,24 +780,6 @@ export default {
       this.messages = [];
     },
 
-    formatDate(timeString) {
-      if (!timeString) return "";
-
-      // ISO формат (2025-07-29T00:04:25Z)
-      const date = new Date(timeString);
-
-      if (isNaN(date)) return timeString; // если не смог распарсить
-
-      const day = date.getDate().toString().padStart(2, "0");
-      const month = (date.getMonth() + 1).toString().padStart(2, "0");
-      const year = date.getFullYear();
-      const hours = date.getHours().toString().padStart(2, "0");
-      const minutes = date.getMinutes().toString().padStart(2, "0");
-      const seconds = date.getSeconds().toString().padStart(2, "0");
-
-      return `${day}.${month}.${year} ${hours}:${minutes}:${seconds}`;
-    },
-
     groupBy(type) {
       this.grouping = type;
     },
@@ -801,8 +788,6 @@ export default {
       this.grouping = null;
       this.selectedRegion = null;
     },
-
-    // ------------------------------------------------------------------------------------------------
 
     // ------------------------------------------------------------------------------------------------
 
@@ -828,7 +813,6 @@ export default {
 
       try {
         console.log(`Telnet localhost для станции: ${station.stationName}`);
-
         const { data } = await axios.get(`${this.baseURL}/server/telnet.php`, {
           params: {
             host: telnetIP[0],
@@ -888,7 +872,7 @@ export default {
         }
       });
     },
-    // ----------------------------------------- Когда кликаем по сообщению (в самом блоке сообщений)... переделать модалку бд пока хз
+    // ------------------ Когда кликаем по сообщению (в самом блоке сообщений)...
     showMessageDetail(message) {
       const modal = new bootstrap.Modal(
         document.getElementById("modalMessage")
@@ -910,6 +894,25 @@ export default {
     },
 
     //! utils -----------------------------------
+
+    formatDate(timeString) {
+      if (!timeString) return "";
+
+      // ISO формат (2025-07-29T00:04:25Z)
+      const date = new Date(timeString);
+
+      if (isNaN(date)) return timeString; // если не смог распарсить
+
+      const day = date.getDate().toString().padStart(2, "0");
+      const month = (date.getMonth() + 1).toString().padStart(2, "0");
+      const year = date.getFullYear();
+      const hours = date.getHours().toString().padStart(2, "0");
+      const minutes = date.getMinutes().toString().padStart(2, "0");
+      const seconds = date.getSeconds().toString().padStart(2, "0");
+
+      return `${day}.${month}.${year} ${hours}:${minutes}:${seconds}`;
+    },
+
     // подсчет кол-во страниц
     getPageCount(totalCount, limit = 5) {
       const pages = Math.ceil(totalCount / limit);

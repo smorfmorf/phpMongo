@@ -36,12 +36,11 @@ function getStationInstrumentListBySiteId($siteId)
         $pass_Postgres
     );
     //!~ Это работает: 180 
-    $dsnTest = "pgsql:host=10.8.3.180;port=5432;dbname=ferhri.amur;user=postgres;password=qq";
+    // $dsnTest = "pgsql:host=10.8.3.180;port=5432;dbname=ferhri.amur;user=postgres;password=qq";
 
     $stationsData = [];
     try {
-    // TODO: ТУТ 180 ПОРТ НУЖНО ЗАМЕНИТЬ dsnTest на dsn
-        $pdo = new PDO($dsnTest);
+        $pdo = new PDO($dsn);
         $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
         // Собираем список ID из словаря
